@@ -1,0 +1,5 @@
+# These hold your Academy sign-in or your chats. Never commit them.
+tokens.json
+conversations.json
+.venv/
+__pycache__/
